@@ -1,0 +1,28 @@
+node_modules/
+**/node_modules/
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+dist/
+coverage/
+.next/
+.firebase/
+firebase-debug.log
+*.pem
+*.key
+serviceAccount*.json
+*service-account*.json
+firebase-adminsdk*.json
+
+# AI tool reference folders
+.agents/
+.claude/
+.windsurf/
+
+# Ignore AI tool folders at any level
+**/.agents/
+**/.claude/
+**/.windsurf/
